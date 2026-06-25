@@ -1,0 +1,12 @@
+{
+  "name": "aether-and-thyme",
+  "version": "1.0.0",
+  "description": "Premium modern botanical fine dining restaurant website and operations manager",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}

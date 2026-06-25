@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether & Thyme | Modern Botanical Fine Dining</title>
+    <meta name="description" content="Experience modern, botanical-infused fine dining at Aether & Thyme. Foraged ingredients, seasonal menus, and an immersive culinary atmosphere in a luxurious setting.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-symbol">⚜</span>
+                <span class="logo-text">Aether &amp; Thyme</span>
+            </a>
+            
+            <!-- Desktop Nav -->
+            <nav class="desktop-nav" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">Our Story</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reservation" class="nav-link">Reservations</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Cart Trigger Button -->
+                <button class="cart-trigger" id="cart-trigger" aria-label="Open shopping cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shopping-bag">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+
+                <!-- Book Table Button -->
+                <a href="#reservation" class="btn btn-primary btn-header-book">Book a Table</a>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION OVERLAY -->
+    <aside class="mobile-nav-panel" id="mobile-nav-panel">
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+            <ul>
+                <li><a href="#home" class="mobile-link">Home</a></li>
+                <li><a href="#about" class="mobile-link">Our Story</a></li>
+                <li><a href="#menu" class="mobile-link">Menu</a></li>
+                <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+                <li><a href="#reservation" class="mobile-link">Reservations</a></li>
+                <li><a href="#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-nav-footer">
+            <a href="#reservation" class="btn btn-primary mobile-book-btn">Book a Table</a>
+        </div>
+    </aside>
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="home">
+            <div class="hero-bg-wrapper">
+                <img src="assets/hero_bg.png" alt="Luxurious botanical fine dining restaurant interior at Aether & Thyme" class="hero-bg-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content container">
+                <span class="hero-subtitle">Modern Botanical Fine Dining</span>
+                <h1 class="hero-title">Where Culinary Art Meets Wild Botanicals</h1>
+                <p class="hero-description">An immersive gastronomic journey integrating locally foraged botanicals, organic seasonal harvests, and avant-garde culinary crafts.</p>
+                <div class="hero-ctas">
+                    <a href="#reservation" class="btn btn-primary">Book a Table</a>
+                    <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down to About Section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow-down"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <span class="section-subtitle">Our Philosophy</span>
+                        <h2 class="section-title">The Culinary Spirit of Foraging</h2>
+                        <div class="section-divider"></div>
+                        <p class="about-lead">At Aether &amp; Thyme, we believe that the earth provides the most exquisite palettes. Chef Marcus Vane combines centuries-old foraging knowledge with state-of-the-art sensory gastronomy.</p>
+                        <p class="about-body">Every leaf, root, bloom, and essence is sourced with deep reverence for nature. We partner exclusively with sustainable, bio-dynamic family farms within fifty miles of our doors, ensuring that what rests on your plate is a pure, unadulterated snapshot of the current season's soil, forest, and coast.</p>
+                        
+                        <div class="chef-quote-box">
+                            <p class="chef-quote">"Gastronomy is not just about feeding the body; it is a sensory dialogue with the wild landscapes that surround us."</p>
+                            <span class="chef-name">Chef Marcus Vane, Head Gastronomist</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-media">
+                        <div class="image-stack">
+                            <div class="image-stack-item image-stack-item-back">
+                                <img src="assets/chef_portrait.png" alt="Chef Marcus Vane plating a gourmet botanical dish" class="about-img">
+                            </div>
+                            <div class="image-stack-badge">
+                                <span class="badge-num">10+</span>
+                                <span class="badge-lbl">Years of Michelin Excellence</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- USP Cards -->
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Foraged Botanicals</h3>
+                        <p>Wild blossoms, herbs, and roots sustainably collected by our resident foragers at dawn.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Local Biodynamics</h3>
+                        <p>We source all proteins and produce from certified local biodynamic agricultural partners.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Sensory Gastronomy</h3>
+                        <p>Combining traditional baking, dry aging, and molecular techniques for unique flavors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DYNAMIC MENU SECTION -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Our Offerings</span>
+                    <h2 class="section-title">The Seasonal Palette</h2>
+                    <div class="section-divider mx-auto"></div>
+                    <p class="section-desc">Each creation represents the absolute height of the current micro-season. Select a category below to explore and add items to your online order.</p>
+                </div>
+
+                <!-- Menu Tabs -->
+                <div class="menu-tabs" id="menu-tabs">
+                    <button class="tab-btn active" data-category="appetizers">Appetizers</button>
+                    <button class="tab-btn" data-category="mains">Main Courses</button>
+                    <button class="tab-btn" data-category="desserts">Desserts</button>
+                    <button class="tab-btn" data-category="drinks">Botanical Libations</button>
+                </div>
+
+                <!-- Menu Content Grid -->
+                <div class="menu-grid" id="menu-grid">
+                    <!-- Appetizers (Active by default) -->
+                    <div class="menu-item-card" data-category="appetizers">
+                        <div class="menu-item-image-wrapper">
+                            <img src="assets/dish_appetizer.png" alt="Heirloom Beet Carpaccio" class="menu-item-img">
+                            <span class="item-tag chef-special">Chef's Special</span>
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Heirloom Beet Carpaccio</h3>
+                                <span class="menu-item-price">$18</span>
+                            </div>
+                            <p class="menu-item-desc">Roasted organic heirloom beets, whipped artisanal goat cheese mousse, toasted pine nuts, microgreens, wild clover honey &amp; thyme vinaigrette.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge vegetarian" title="Vegetarian">V</span>
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="beet-carpaccio" data-name="Heirloom Beet Carpaccio" data-price="18.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="appetizers">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Foraged Forest Mushroom Tart</h3>
+                                <span class="menu-item-price">$20</span>
+                            </div>
+                            <p class="menu-item-desc">Foraged chanterelle and black trumpet mushrooms, caramelized sweet shallots, fresh garden thyme, crisp flaky puff pastry, white truffle oil glaze.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge vegetarian" title="Vegetarian">V</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="mushroom-tart" data-name="Foraged Forest Mushroom Tart" data-price="20.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="appetizers">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Seared Hokkaido Scallops</h3>
+                                <span class="menu-item-price">$24</span>
+                            </div>
+                            <p class="menu-item-desc">Wild-caught scallops, smooth sweet green pea &amp; mint purée, crispy artisanal pancetta crumbles, cold-pressed lemon verbena oil.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="scallops-pea" data-name="Seared Hokkaido Scallops" data-price="24.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mains (Hidden by default, shown via class toggle) -->
+                    <div class="menu-item-card hidden" data-category="mains">
+                        <div class="menu-item-image-wrapper">
+                            <img src="assets/dish_main.png" alt="Pan-Seared Chilean Sea Bass" class="menu-item-img">
+                            <span class="item-tag chef-special">Signature</span>
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Pan-Seared Chilean Sea Bass</h3>
+                                <span class="menu-item-price">$45</span>
+                            </div>
+                            <p class="menu-item-desc">Butter-basted sea bass filet, saffron-infused lobster foam, buttered baby asparagus spears, roasted fingerling potatoes, edible botanicals.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="seabass-main" data-name="Pan-Seared Chilean Sea Bass" data-price="45.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card hidden" data-category="mains">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Truffle Filet Mignon</h3>
+                                <span class="menu-item-price">$52</span>
+                            </div>
+                            <p class="menu-item-desc">8oz grass-fed beef tenderloin, wild forest mushroom duxelles, parsnip purée, Cabernet Sauvignon reduction, freshly shaved black summer truffles.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="filet-mignon" data-name="Truffle Filet Mignon" data-price="52.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card hidden" data-category="mains">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Herb Crusted Rack of Lamb</h3>
+                                <span class="menu-item-price">$48</span>
+                            </div>
+                            <p class="menu-item-desc">Roasted rack of young lamb, garden thyme &amp; rosemary breadcrumb crust, honey-glazed baby carrots, wild rosemary reduction, crispy parsnip chips.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge chef-special-badge" title="Chef's Special">CS</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="lamb-rack" data-name="Herb Crusted Rack of Lamb" data-price="48.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card hidden" data-category="mains">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Garden Botanical Risotto</h3>
+                                <span class="menu-item-price">$36</span>
+                            </div>
+                            <p class="menu-item-desc">Creamy Carnaroli rice, asparagus spears, wild spring ramps, tender pea shoots, edible violet blossoms, aged Parmigiano-Reggiano.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge vegetarian" title="Vegetarian">V</span>
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="botanical-risotto" data-name="Garden Botanical Risotto" data-price="36.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Desserts (Hidden by default) -->
+                    <div class="menu-item-card hidden" data-category="desserts">
+                        <div class="menu-item-image-wrapper">
+                            <img src="assets/dish_dessert.png" alt="Aether Chocolate Dome" class="menu-item-img">
+                            <span class="item-tag chef-special">Visual Art</span>
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Aether Chocolate Dome</h3>
+                                <span class="menu-item-price">$16</span>
+                            </div>
+                            <p class="menu-item-desc">Dark Valrhona chocolate sphere, poured hot Madagascar vanilla espresso ganache, vibrant raspberry coulis, 24k edible gold leaf flakes.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="chocolate-dome" data-name="Aether Chocolate Dome" data-price="16.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card hidden" data-category="desserts">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Lavender &amp; Honey Crème Brûlée</h3>
+                                <span class="menu-item-price">$14</span>
+                            </div>
+                            <p class="menu-item-desc">Silky, smooth custard infused with organic English lavender, hand-torched amber sugar crust, fresh garden berries, organic lemon balm.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge vegetarian" title="Vegetarian">V</span>
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="lavender-creme" data-name="Lavender &amp; Honey Crème Brûlée" data-price="14.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card hidden" data-category="desserts">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Matcha Pistachio Mille-Feuille</h3>
+                                <span class="menu-item-price">$15</span>
+                            </div>
+                            <p class="menu-item-desc">Crispy caramelized puff pastry layers, stone-ground Uji matcha pastry cream, roasted Sicilian pistachio crumbles, dusting of green tea snow.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge vegetarian" title="Vegetarian">V</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="matcha-mille" data-name="Matcha Pistachio Mille-Feuille" data-price="15.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Drinks (Hidden by default) -->
+                    <div class="menu-item-card hidden" data-category="drinks">
+                        <div class="menu-item-image-wrapper">
+                            <img src="assets/dish_drink.png" alt="The Smoky Sage Cocktail" class="menu-item-img">
+                            <span class="item-tag chef-special">Smoked</span>
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">The Smoky Sage</h3>
+                                <span class="menu-item-price">$18</span>
+                            </div>
+                            <p class="menu-item-desc">Small-batch botanical gin, fresh lemon verbena juice, organic white peach purée, cold-smoked sage leaf, botanical elderflower tonic water.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="smoky-sage" data-name="The Smoky Sage" data-price="18.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card hidden" data-category="drinks">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Rosemary Mezcal Paloma</h3>
+                                <span class="menu-item-price">$17</span>
+                            </div>
+                            <p class="menu-item-desc">Artisanal wood-fired Mezcal, freshly squeezed ruby red grapefruit juice, house-made rosemary syrup, charred rosemary sprig, black sea salt rim.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="rosemary-paloma" data-name="Rosemary Mezcal Paloma" data-price="17.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card hidden" data-category="drinks">
+                        <div class="menu-item-info no-image">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-title">Thyme &amp; Lavender Spritz</h3>
+                                <span class="menu-item-price">$16</span>
+                            </div>
+                            <p class="menu-item-desc">Sparkling Prosecco Superiore, hand-distilled local lavender liqueur, organic honey, muddled lemon thyme, mineral club soda sprig garnish.</p>
+                            <div class="menu-item-footer">
+                                <div class="dietary-badges">
+                                    <span class="badge vegetarian" title="Vegetarian">V</span>
+                                    <span class="badge gluten-free" title="Gluten-Free">GF</span>
+                                </div>
+                                <button class="btn btn-small add-to-cart-btn" data-id="thyme-spritz" data-name="Thyme &amp; Lavender Spritz" data-price="16.00">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE GALLERY SECTION -->
+        <section class="gallery-section section-padding" id="gallery">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Visual Experience</span>
+                    <h2 class="section-title">The Culinary Canvas</h2>
+                    <div class="section-divider mx-auto"></div>
+                    <p class="section-desc">A visual glimpse into our plates, our garden botanical ingredients, and the moody, elegant dining lounge at Aether &amp; Thyme.</p>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid" id="gallery-grid">
+                    <div class="gallery-item" data-index="0" data-src="assets/hero_bg.png" data-caption="Our dark botanical dining room lounge, illuminated by soft flickering candlelight.">
+                        <img src="assets/hero_bg.png" alt="Aether & Thyme dining lounge room interior" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <span class="view-icon">🔍</span>
+                            <span class="hover-title">The Dining Space</span>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-item" data-index="1" data-src="assets/chef_portrait.png" data-caption="Chef Marcus Vane meticulously plating and garnishing with micro-herbs.">
+                        <img src="assets/chef_portrait.png" alt="Chef Marcus plating gourmet cuisine" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <span class="view-icon">🔍</span>
+                            <span class="hover-title">Chef Marcus Vane</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-index="2" data-src="assets/dish_appetizer.png" data-caption="Signature Heirloom Beet Carpaccio featuring vibrant circles and goat cheese dollops.">
+                        <img src="assets/dish_appetizer.png" alt="Heirloom Beet Carpaccio salad platter" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <span class="view-icon">🔍</span>
+                            <span class="hover-title">Beet Carpaccio</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-index="3" data-src="assets/dish_main.png" data-caption="Pan-seared sea bass served with asparagus tips, gold leaf, and saffron foam.">
+                        <img src="assets/dish_main.png" alt="Pan-Seared Chilean Sea Bass main course" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <span class="view-icon">🔍</span>
+                            <span class="hover-title">Sea Bass Filet</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-index="4" data-src="assets/dish_dessert.png" data-caption="Aether Chocolate Dome, layered with gold flakes and raspberry coulis syrup.">
+                        <img src="assets/dish_dessert.png" alt="Aether Chocolate Dome melting dessert" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <span class="view-icon">🔍</span>
+                            <span class="hover-title">Valrhona Chocolate Dome</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-index="5" data-src="assets/dish_drink.png" data-caption="The Smoky Sage Cocktail featuring muddled berries, gin, and an active smoke bubble.">
+                        <img src="assets/dish_drink.png" alt="The Smoky Sage craft cocktail spritz" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <span class="view-icon">🔍</span>
+                            <span class="hover-title">The Smoky Sage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CUSTOM TESTIMONIALS SECTION -->
+        <section class="testimonials-section section-padding bg-darker">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Guest Reviews</span>
+                    <h2 class="section-title">Whispers from the Dining Room</h2>
+                    <div class="section-divider mx-auto"></div>
+                </div>
+
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <div class="testimonials-wrapper">
+                        <div class="testimonial-slide active">
+                            <div class="rating">★★★★★</div>
+                            <p class="testimonial-text">"An absolute revelation. The beetroot carpaccio is a work of pure culinary art, and the smoky sage cocktail had us spellbound. The botanical ambiance feels both incredibly exclusive and deeply grounded in nature."</p>
+                            <span class="guest-name">Eleanor Vance</span>
+                            <span class="guest-role">Epicurean Magazine</span>
+                        </div>
+                        <div class="testimonial-slide">
+                            <div class="rating">★★★★★</div>
+                            <p class="testimonial-text">"The pan-seared sea bass was transcendent. Saffron foam and asparagus cooked to crisp perfection. Aether &amp; Thyme isn't just dining; it is high-fidelity culinary storytelling at its peak."</p>
+                            <span class="guest-name">Julian Mercer</span>
+                            <span class="guest-role">Food &amp; Wine Guide</span>
+                        </div>
+                        <div class="testimonial-slide">
+                            <div class="rating">★★★★★</div>
+                            <p class="testimonial-text">"A masterclass in botanical mixology. The Smoky Sage cocktail with the smoke bubble is visual poetry, but the taste is what lingers. Simply extraordinary atmosphere."</p>
+                            <span class="guest-name">Clara Sterling</span>
+                            <span class="guest-role">The Portland Critic</span>
+                        </div>
+                    </div>
+                    <div class="slider-dots" id="slider-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESERVATION SYSTEM -->
+        <section class="reservation-section section-padding" id="reservation">
+            <div class="container">
+                <div class="reservation-box">
+                    <div class="reservation-info">
+                        <span class="section-subtitle">Secure a Table</span>
+                        <h2 class="section-title">An Immersive Seat Awaits</h2>
+                        <p class="reservation-info-text">Due to our intimate seating arrangements and focus on custom-crafted botanical menus, we highly recommend booking ahead. Walk-ins are accommodated based on daily forage availability.</p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon">⚜</div>
+                                <div>
+                                    <h4>Cancellation Policy</h4>
+                                    <p>We hold tables for 15 minutes. Cancellations should be made at least 24 hours in advance.</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon">⚜</div>
+                                <div>
+                                    <h4>Special Experiences</h4>
+                                    <p>To reserve the 10-course Chef's Counter tasting menu, please select 'Chef's Counter' area in the form.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reservation-form-container">
+                        <form id="reservation-form" class="reservation-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label for="res-name">Full Name *</label>
+                                    <input type="text" id="res-name" required placeholder="Marcus Aurelius">
+                                    <span class="error-message">Name is required</span>
+                                </div>
+                                <div class="form-group col-6">
+                                    <label for="res-email">Email Address *</label>
+                                    <input type="email" id="res-email" required placeholder="emperor@rome.com">
+                                    <span class="error-message">Valid email is required</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label for="res-phone">Phone Number *</label>
+                                    <input type="tel" id="res-phone" required placeholder="(555) 019-2834">
+                                    <span class="error-message">Valid phone number is required</span>
+                                </div>
+                                <div class="form-group col-6">
+                                    <label for="res-guests">Party Size *</label>
+                                    <select id="res-guests" required>
+                                        <option value="" disabled selected>Select Guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                        <option value="7">7 Guests</option>
+                                        <option value="8">8+ Guests (Contact Event Coordinator)</option>
+                                    </select>
+                                    <span class="error-message">Party size is required</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label for="res-date">Date *</label>
+                                    <input type="date" id="res-date" required>
+                                    <span class="error-message">Select a future date</span>
+                                </div>
+                                <div class="form-group col-6">
+                                    <label for="res-time">Time Slot *</label>
+                                    <select id="res-time" required>
+                                        <option value="" disabled selected>Select Time</option>
+                                        <option value="17:00">5:00 PM</option>
+                                        <option value="17:30">5:30 PM</option>
+                                        <option value="18:00">6:00 PM</option>
+                                        <option value="18:30">6:30 PM</option>
+                                        <option value="19:00">7:00 PM</option>
+                                        <option value="19:30">7:30 PM</option>
+                                        <option value="20:00">8:00 PM</option>
+                                        <option value="20:30">8:30 PM</option>
+                                        <option value="21:00">9:00 PM</option>
+                                    </select>
+                                    <span class="error-message">Select an available time slot</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="res-seating">Seating Preference</label>
+                                <select id="res-seating">
+                                    <option value="Main Dining Room">Main Dining Room Lounge</option>
+                                    <option value="Glass Conservatory">Glass Conservatory (Garden View)</option>
+                                    <option value="Chef's Counter">Chef's Tasting Counter (+10 Course Chef Menu)</option>
+                                    <option value="No Preference" selected>No Preference (First Available)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="res-requests">Special Requests / Dietary Restrictions</label>
+                                <textarea id="res-requests" rows="3" placeholder="Allergies, birthday celebrations, or menu requests..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT & LOCATION -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Hours &amp; Location</h2>
+                    <div class="section-divider mx-auto"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Location Card -->
+                    <div class="contact-info-panel">
+                        <!-- Live Status Badge -->
+                        <div class="live-status-container">
+                            <span class="status-indicator-dot" id="status-dot"></span>
+                            <span class="status-text" id="status-text">Checking Hours...</span>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h3>Address</h3>
+                                <p>180 Botanist Crescent, Foraging Quarter<br>Portland, OR 97205</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h3>Reservations &amp; Orders</h3>
+                                <p><a href="tel:+15035550199" class="contact-link">+1 (503) 555-0199</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="contact-icon">✉</div>
+                            <div>
+                                <h3>Inquiries</h3>
+                                <p><a href="mailto:essence@aetherandthyme.com" class="contact-link">essence@aetherandthyme.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="hours-table-wrapper">
+                            <h3>Hours of Gathering</h3>
+                            <table class="hours-table">
+                                <tr>
+                                    <td>Monday - Tuesday</td>
+                                    <td class="text-right text-muted">Closed (Foraging Days)</td>
+                                </tr>
+                                <tr>
+                                    <td>Wednesday - Thursday</td>
+                                    <td class="text-right">5:00 PM - 10:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Friday - Saturday</td>
+                                    <td class="text-right">5:00 PM - 11:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Sunday</td>
+                                    <td class="text-right">4:00 PM - 9:30 PM</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Custom Visual Map Graphics / Iframe -->
+                    <div class="map-and-form-panel">
+                        <div class="map-wrapper">
+                            <!-- Visual Graphic representation of local map -->
+                            <div class="styled-map-fallback">
+                                <div class="map-bg-pattern"></div>
+                                <div class="map-pin animate-pulse">
+                                    <span class="pin-symbol">⚜</span>
+                                    <span class="pin-tooltip">Aether &amp; Thyme</span>
+                                </div>
+                                <span class="map-caption">Aether &amp; Thyme - 180 Botanist Crescent, Portland, OR</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-container">
+                            <h3>Send a Message</h3>
+                            <form id="contact-form" novalidate>
+                                <div class="form-group">
+                                    <label for="contact-name">Name *</label>
+                                    <input type="text" id="contact-name" required placeholder="Your Name">
+                                    <span class="error-message">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Email *</label>
+                                    <input type="email" id="contact-email" required placeholder="your.email@domain.com">
+                                    <span class="error-message">Valid email is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-msg">Message *</label>
+                                    <textarea id="contact-msg" rows="4" required placeholder="How may we assist you? Special events, press, or feedback..."></textarea>
+                                    <span class="error-message">Message is required</span>
+                                </div>
+                                <button type="submit" class="btn btn-secondary">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER SIGNUP -->
+        <section class="newsletter-section section-padding bg-darker">
+            <div class="container text-center max-w-600">
+                <span class="section-subtitle">Seasonal Dispatches</span>
+                <h2>Receive Our Foraging Chronicles</h2>
+                <p>Subscribe to receive notifications of micro-seasonal menus, exclusive chef counter dinners, and wild foraging chronicles.</p>
+                <form id="newsletter-form" class="newsletter-form" novalidate>
+                    <div class="newsletter-input-group">
+                        <input type="email" id="newsletter-email" required placeholder="Enter your email address" aria-label="Newsletter email address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                    <span class="error-message block-error" id="newsletter-error">Enter a valid email address</span>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-symbol">⚜</span>
+                    <span class="logo-text">Aether &amp; Thyme</span>
+                </a>
+                <p class="footer-tagline">Exquisite botanical fine dining capturing the transient nature of micro-seasons.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" aria-label="Aether and Thyme on Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" aria-label="Aether and Thyme on Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="https://pinterest.com" target="_blank" aria-label="Aether and Thyme on Pinterest">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="2" x2="22" y2="6"></line><path d="M7.5 14.5L2 20v-5.5L7.5 9l5.5 5.5-5.5 5.5z"></path></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Seasonal Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Reservations</h4>
+                <ul>
+                    <li><a href="#reservation">Book a Table</a></li>
+                    <li><a href="#reservation">Chef's Table</a></li>
+                    <li><a href="#contact">Private Functions</a></li>
+                    <li><a href="#contact">Press Enquiries</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Find Us</h4>
+                <p>180 Botanist Crescent,<br>Foraging Quarter, Portland, OR</p>
+                <p class="footer-phone"><a href="tel:+15035550199">+1 (503) 555-0199</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <div class="container flex-between">
+                <p>&copy; 2026 Aether &amp; Thyme. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="admin.html" style="margin-right: 15px; color: var(--color-primary);">Operations Panel</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ONLINE ORDERING SIDEBAR (CART DRAWER) -->
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart drawer">
+        <div class="cart-drawer-header">
+            <h3>Gathering Order</h3>
+            <button class="cart-close-btn" id="cart-close" aria-label="Close cart drawer">×</button>
+        </div>
+        
+        <!-- Cart Contents Container -->
+        <div class="cart-body">
+            <!-- Empty state -->
+            <div class="cart-empty-state" id="cart-empty">
+                <div class="empty-icon">⚜</div>
+                <p>Your basket is empty.</p>
+                <p class="sub">Select items from our Seasonal Menu to add them here.</p>
+                <a href="#menu" class="btn btn-secondary" id="cart-go-menu-btn">Browse Menu</a>
+            </div>
+
+            <!-- Cart Items List -->
+            <div class="cart-items" id="cart-items">
+                <!-- Dynamically generated through JavaScript -->
+            </div>
+
+            <!-- Checkout Info Forms (Hidden when cart empty) -->
+            <div class="cart-order-form-container hidden" id="cart-checkout-section">
+                <div class="cart-divider"></div>
+                
+                <div class="order-pricing">
+                    <div class="price-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">$0.00</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Foraged Surcharge &amp; Tax (12%)</span>
+                        <span id="cart-tax">$0.00</span>
+                    </div>
+                    <div class="price-row total-row">
+                        <span>Total</span>
+                        <span id="cart-total">$0.00</span>
+                    </div>
+                </div>
+
+                <div class="cart-divider"></div>
+                
+                <form id="cart-checkout-form" class="checkout-form" novalidate>
+                    <h4>Order Information</h4>
+                    
+                    <div class="form-group">
+                        <label for="order-type">Order Method *</label>
+                        <select id="order-type" required>
+                            <option value="pickup" selected>Table Pick-up (Dine-in)</option>
+                            <option value="delivery">Curbside Takeout / Delivery</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-name">Your Name *</label>
+                        <input type="text" id="order-name" required placeholder="Guest Name">
+                        <span class="error-message">Name is required</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-phone">Phone Number *</label>
+                        <input type="tel" id="order-phone" required placeholder="(555) 555-5555">
+                        <span class="error-message">Valid phone is required</span>
+                    </div>
+
+                    <div id="delivery-address-group" class="form-group hidden">
+                        <label for="order-address">Delivery Address *</label>
+                        <input type="text" id="order-address" placeholder="123 Botanical Lane, Portland">
+                        <span class="error-message">Address is required for delivery</span>
+                    </div>
+
+                    <div id="table-number-group" class="form-group">
+                        <label for="order-table">Table Number (If dine-in) *</label>
+                        <input type="text" id="order-table" required value="Bar Lounge" placeholder="Table 5, Lounge 2...">
+                        <span class="error-message">Table description is required</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Submit Order</button>
+                </form>
+            </div>
+        </div>
+    </aside>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- BOOKING SUCCESS MODAL -->
+    <div class="modal-backdrop" id="res-success-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close modal">&times;</button>
+            <div class="modal-body text-center">
+                <div class="success-icon animate-scale">✓</div>
+                <h2>Tasting Reserved</h2>
+                <p class="modal-subtitle">Your table is prepared at Aether &amp; Thyme</p>
+                <div class="section-divider mx-auto"></div>
+                
+                <div class="modal-details-card">
+                    <div class="detail-row">
+                        <strong>Guest Name</strong>
+                        <span id="modal-val-name">John Doe</span>
+                    </div>
+                    <div class="detail-row">
+                        <strong>Date &amp; Time</strong>
+                        <span id="modal-val-datetime">Wednesday, July 15 @ 7:00 PM</span>
+                    </div>
+                    <div class="detail-row">
+                        <strong>Party Size</strong>
+                        <span id="modal-val-guests">4 Guests</span>
+                    </div>
+                    <div class="detail-row">
+                        <strong>Seating Area</strong>
+                        <span id="modal-val-area">Glass Conservatory</span>
+                    </div>
+                    <div class="detail-row">
+                        <strong>Reservation ID</strong>
+                        <span id="modal-val-id" class="text-gold">AT-498263</span>
+                    </div>
+                </div>
+
+                <p class="modal-notice">A confirmation and digital calendar link have been sent to your email. We look forward to guiding your sensory voyage.</p>
+                
+                <button class="btn btn-primary" id="res-success-confirm-btn">Return to Lounge</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ONLINE ORDER SUCCESS MODAL -->
+    <div class="modal-backdrop" id="order-success-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="order-close-btn" aria-label="Close modal">&times;</button>
+            <div class="modal-body text-center">
+                <div class="success-icon animate-scale">✓</div>
+                <h2>Order Received</h2>
+                <p class="modal-subtitle">Chef Marcus is preparing your botanical delicacies</p>
+                <div class="section-divider mx-auto"></div>
+                
+                <div class="modal-details-card">
+                    <div class="detail-row">
+                        <strong>Order ID</strong>
+                        <span id="modal-order-id" class="text-gold">ORD-839210</span>
+                    </div>
+                    <div class="detail-row">
+                        <strong>Estimated Preparation</strong>
+                        <span id="modal-order-time">25-35 Minutes</span>
+                    </div>
+                    <div class="detail-row">
+                        <strong>Total Charged</strong>
+                        <span id="modal-order-total">$84.00</span>
+                    </div>
+                    <div class="detail-row">
+                        <strong>Method</strong>
+                        <span id="modal-order-method">Table Pick-up (Table 12)</span>
+                    </div>
+                </div>
+
+                <p class="modal-notice">Your credit card was authorized successfully. You will receive an SMS update once the chef plates your items.</p>
+                
+                <button class="btn btn-primary" id="order-success-confirm-btn">Return to Lounge</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox-modal" id="lightbox-modal">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img" class="lightbox-img">
+            <div class="lightbox-caption" id="lightbox-caption">Description of Image</div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATIONS CONTAINER -->
+    <div class="toast-container" id="toast-container">
+        <!-- Toast items will be dynamically injected here -->
+    </div>
+
+    <!-- DYNAMIC VISUAL LOADER FOR SUBMISSIONS -->
+    <div class="loader-overlay" id="visual-loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <div class="loader-symbol">⚜</div>
+            <h3 id="loader-title">Consulting Foragers</h3>
+            <p id="loader-subtitle">Gathering fresh wild components...</p>
+        </div>
+    </div>
+
+    <!-- Main JavaScript Application -->
+    <script src="js/app.js"></script>
+</body>
+</html>
